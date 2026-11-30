@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Consultor Certo — Notícias e guia de planos de saúde</title>
 <meta name="description" content="Notícias da saúde suplementar, explicações sobre reajustes, carência e portabilidade, e cotação de plano de saúde pelo WhatsApp com um corretor.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Consultor Certo">
+<meta property="og:title" content="Consultor Certo — Notícias e guia de planos de saúde">
+<meta property="og:description" content="Notícias da saúde suplementar explicadas sem complicação e cotação grátis de plano de saúde pelo WhatsApp.">
+<meta property="og:url" content="https://oconsultorcerto.com.br/">
+<meta property="og:image" content="https://oconsultorcerto.com.br/img/logo.png">
 <link rel="icon" type="image/png" href="img/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -287,6 +293,25 @@
   .recado blockquote{margin:18px 0;padding:18px 22px;border-left:4px solid var(--teal);background:var(--paper);border-radius:0 14px 14px 0;color:var(--ink-2);font-size:1.05rem}
   .recado ol{padding-left:20px;color:var(--ink-2);display:grid;gap:8px;margin:0 0 20px}
   @media(max-width:760px){.recado{grid-template-columns:1fr}.recado .vid{max-width:340px;margin:0 auto}}
+
+  /* ===== compartilhar ===== */
+  .sh-btn{display:inline-flex;align-items:center;gap:.45em;margin:.2em 0 .6em;padding:.42em .95em;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--teal-d);font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;transition:background .15s,color .15s,border-color .15s;vertical-align:middle}
+  .sh-btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+  .sh-btn svg{width:15px;height:15px;flex:none}
+  .capa .sh-btn,.cta .sh-btn,.news article.feat .sh-btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+  .capa .sh-btn:hover,.cta .sh-btn:hover,.news article.feat .sh-btn:hover{background:#fff;color:var(--ink)}
+  .capa .ctas .sh-btn{margin:0;padding:.9em 1.3em;font-size:.95rem}
+  .news .meta .sh-btn{margin:0;padding:.3em .75em;font-size:.75rem}
+  .news .meta .acts{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .sh-pop{position:fixed;z-index:60;min-width:220px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px -20px rgba(12,24,56,.45);padding:8px;display:none}
+  .sh-pop.on{display:block}
+  .sh-pop a,.sh-pop button{display:flex;align-items:center;gap:10px;width:100%;padding:.65em .8em;border:0;background:none;border-radius:9px;font:inherit;font-size:.9rem;color:var(--ink);text-decoration:none;cursor:pointer;text-align:left}
+  .sh-pop a:hover,.sh-pop button:hover{background:var(--mint)}
+  .sh-pop b{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;padding:.4em .8em .2em}
+  .sh-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:999px;font-size:.88rem;opacity:0;transition:.25s;z-index:70;pointer-events:none}
+  .sh-toast.on{opacity:1;transform:translateX(-50%)}
+  .news article.alvo{outline:3px solid var(--coral);outline-offset:3px}
+  section[id]{scroll-margin-top:80px}.news article{scroll-margin-top:90px}
 </style>
 </head>
 <body>
@@ -332,7 +357,7 @@
 
 <main id="topo">
   <!-- CAPA -->
-  <section class="capa">
+  <section class="capa" id="inicio" data-share="Consultor Certo: notícias e cotação de plano de saúde no RJ">
     <div class="wrap">
       <div>
         <div class="badge"><img src="img/logo.png" alt="Logo Consultor Certo"></div>
@@ -356,7 +381,7 @@
   </section>
 
   <!-- COTAÇÃO -->
-  <section class="hero" id="cotacao">
+  <section class="hero" id="cotacao" data-share="Cotação grátis de plano de saúde pelo WhatsApp">
     <div class="wrap">
       <div>
         <div class="eyebrow">Cotação em 30 segundos</div>
@@ -406,7 +431,7 @@
 
 
   <!-- CAMPANHAS -->
-  <section class="block" id="campanhas">
+  <section class="block" id="campanhas" data-share="Campanhas e descontos de planos de saúde">
     <div class="wrap">
       <div class="head"><div><div class="eyebrow">Campanhas do mês</div><h2>Descontos que estão valendo agora</h2></div><p>Condições por tempo limitado. Fale com o consultor para saber se o seu caso se encaixa.</p></div>
       <div class="promos" id="promos"></div>
@@ -414,7 +439,7 @@
   </section>
 
   <!-- QUEM SOMOS -->
-  <section class="block" id="sobre">
+  <section class="block" id="sobre" data-share="Quem somos: Consultor Certo">
     <div class="wrap sobre">
       <div class="pic"><img class="p" src="img/equipe.jpg" alt="Equipe Consultor Certo"></div>
       <div>
@@ -434,7 +459,7 @@
   </section>
 
   <!-- RECADO DO CONSULTOR -->
-  <section class="block" id="recado">
+  <section class="block" id="recado" data-share="Como contratar um bom plano de saúde (vídeo)">
     <div class="wrap recado">
       <div class="vid"><video src="video/recado-consultor.mp4" poster="video/recado-consultor.jpg" controls playsinline preload="metadata"></video></div>
       <div>
@@ -452,7 +477,7 @@
   </section>
 
   <!-- SHOWCASE -->
-  <section class="showcase">
+  <section class="showcase" id="protecao" data-share="Plano para a família e rede de hospitais no RJ">
     <div class="wrap">
       <div class="head reveal"><div><div class="eyebrow">Proteção que faz diferença</div><h2>Cuidado para quem você ama, nos melhores hospitais</h2></div><p>O plano certo depende da sua família, da sua cidade e dos hospitais que você quer ter por perto.</p></div>
       <div class="show-grid">
@@ -486,7 +511,7 @@
   </section>
 
   <!-- NEWS -->
-  <section class="block" id="noticias">
+  <section class="block" id="noticias" data-share="Notícias da saúde suplementar, toda semana">
     <div class="wrap">
       <div class="head">
         <div><div class="eyebrow">Atualizado toda semana</div><h2>Notícias da saúde suplementar</h2></div>
@@ -498,7 +523,7 @@
   </section>
 
   <!-- GUIDES -->
-  <section class="block" id="guias">
+  <section class="block" id="guias" data-share="Entenda seu plano: carência, portabilidade, reajuste">
     <div class="wrap">
       <div class="head">
         <div><div class="eyebrow">Entenda seu plano</div><h2>O básico que todo beneficiário deveria saber</h2></div>
@@ -509,7 +534,7 @@
   </section>
 
   <!-- PROFILES -->
-  <section class="block" id="perfis">
+  <section class="block" id="perfis" data-share="Qual cotação de plano de saúde faz sentido para você?">
     <div class="wrap">
       <div class="head">
         <div><div class="eyebrow">Para quem</div><h2>Qual cotação faz sentido para você?</h2></div>
@@ -520,7 +545,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="block" id="faq">
+  <section class="block" id="faq" data-share="Dúvidas frequentes sobre plano de saúde">
     <div class="wrap">
       <div class="head"><div><div class="eyebrow">Dúvidas frequentes</div><h2>Perguntas que mais recebemos</h2></div></div>
       <div class="faq" id="faqList"></div>
@@ -528,7 +553,7 @@
   </section>
 
   <!-- CTA -->
-  <section class="block">
+  <section class="block" id="pagar-menos" data-share="Seu plano de saúde subiu demais? Dá para pagar menos">
     <div class="wrap">
       <div class="cta">
         <div>
@@ -543,7 +568,7 @@
     </div>
   </section>
   <!-- ENDEREÇOS -->
-  <section class="block" id="enderecos">
+  <section class="block" id="enderecos" data-share="Endereços do Consultor Certo no Rio, Niterói e São Gonçalo">
     <div class="wrap">
       <div class="head"><div><div class="eyebrow">Atendimento presencial</div><h2>Onde estamos</h2></div><p>Prefere conversar pessoalmente? Visite um dos nossos endereços ou chame no WhatsApp antes para agendar.</p></div>
       <div class="locs" id="locs"></div>
@@ -748,6 +773,12 @@ const FAQ = [
   
   document.title = CONFIG.marca + " — Notícias e guia de planos de saúde";
 
+  // compartilhar: links sempre apontam para o endereço oficial do site
+  const SITE = "https://oconsultorcerto.com.br/";
+  const SH_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>';
+  const slug = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").split("-").slice(0,7).join("-");
+  const nid = n => "n-" + n.date + "-" + slug(n.title);
+
   // ticker
   $("#ticker").innerHTML = STATS.map(s => `<span><b>${esc(s.n)}</b> ${esc(s.l)}</span>`).join("<span>•</span>");
 
@@ -762,12 +793,12 @@ const FAQ = [
   function renderNews(){
     const list = sorted.filter(n => cur==="Todas" || n.tag===cur);
     $("#news").innerHTML = list.map(n => `
-      <article class="${n.feat && cur==='Todas' ? 'feat':''}">
+      <article id="${nid(n)}" class="${n.feat && cur==='Todas' ? 'feat':''}">
         <span class="tag">${esc(n.tag)}</span>
         <h3>${esc(n.title)}</h3>
         <p>${esc(n.text)}</p>
         <div class="why">${esc(n.why)}</div>
-        <div class="meta"><span>${fmt(n.date)}</span><a class="src" href="${esc(n.url)}" target="_blank" rel="noopener">Fonte: ${esc(n.src)} ↗</a></div>
+        <div class="meta"><span>${fmt(n.date)}</span><span class="acts"><button class="sh-btn" type="button" data-sh-id="${nid(n)}" data-sh-title="${esc(n.title)}">${SH_ICON}Compartilhar</button><a class="src" href="${esc(n.url)}" target="_blank" rel="noopener">Fonte: ${esc(n.src)} ↗</a></span></div>
       </article>`).join("");
     $("#filters").innerHTML = tags.map(t => `<button class="chip ${t===cur?'on':''}" data-t="${esc(t)}">${esc(t)}</button>`).join("");
   }
@@ -852,6 +883,52 @@ const FAQ = [
       requestAnimationFrame(step); };
     io ? new IntersectionObserver((es,o) => es.forEach(e => { if(e.isIntersecting){ run(); o.disconnect(); } })).observe(el) : null;
   });
+
+  // botões de compartilhar nas seções
+  document.querySelectorAll("section[data-share]").forEach(sec => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "sh-btn"; b.dataset.shId = sec.id === "inicio" ? "" : sec.id; b.dataset.shTitle = sec.dataset.share;
+    b.innerHTML = SH_ICON + (sec.id === "inicio" ? "Compartilhar o site" : "Compartilhar");
+    const ctas = sec.querySelector(".ctas"), h = sec.querySelector("h2");
+    if(ctas) ctas.appendChild(b); else if(h) h.insertAdjacentElement("afterend", b);
+  });
+  const pop = document.createElement("div"); pop.className = "sh-pop"; document.body.appendChild(pop);
+  const toast = document.createElement("div"); toast.className = "sh-toast"; document.body.appendChild(toast);
+  const aviso = t => { toast.textContent = t; toast.classList.add("on"); setTimeout(() => toast.classList.remove("on"), 2200); };
+  const copiar = async u => { try { await navigator.clipboard.writeText(u); } catch(_) { const t = document.createElement("textarea"); t.value = u; document.body.appendChild(t); t.select(); try{document.execCommand("copy");}catch(e){} t.remove(); } aviso("Link copiado!"); };
+  document.addEventListener("click", async e => {
+    const b = e.target.closest(".sh-btn");
+    if(!b){ if(!e.target.closest(".sh-pop")) pop.classList.remove("on"); return; }
+    e.preventDefault(); e.stopPropagation();
+    const url = SITE + (b.dataset.shId ? "#" + b.dataset.shId : "");
+    const title = b.dataset.shTitle + " | " + CONFIG.marca;
+    if(navigator.share && matchMedia("(pointer:coarse)").matches){ try { await navigator.share({title, text: title, url}); return; } catch(err){ if(err && err.name === "AbortError") return; } }
+    const enc = encodeURIComponent;
+    pop.innerHTML = `<b>Compartilhar</b>
+      <a href="https://wa.me/?text=${enc(title + " " + url)}" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=${enc(url)}" target="_blank" rel="noopener">📘 Facebook</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a href="https://x.com/intent/post?text=${enc(title)}&url=${enc(url)}" target="_blank" rel="noopener">✖ X (Twitter)</a>
+      <a href="mailto:?subject=${enc(title)}&body=${enc(url)}">✉️ E-mail</a>
+      <button type="button" data-copy="${esc(url)}">🔗 Copiar link</button>`;
+    const r = b.getBoundingClientRect(), w = 230;
+    pop.style.left = Math.max(10, Math.min(r.left, innerWidth - w - 10)) + "px";
+    pop.classList.add("on");
+    const h = pop.offsetHeight;
+    pop.style.top = (r.bottom + 8 + h > innerHeight ? Math.max(10, r.top - h - 8) : r.bottom + 8) + "px";
+  });
+  pop.addEventListener("click", e => { const c = e.target.closest("[data-copy]"); if(c){ copiar(c.dataset.copy); } pop.classList.remove("on"); });
+  addEventListener("scroll", () => pop.classList.remove("on"), {passive:true});
+
+  // abrir direto na notícia compartilhada (#n-...)
+  const irPara = () => {
+    const id = decodeURIComponent(location.hash.slice(1)); if(!id.startsWith("n-")) return;
+    if(cur !== "Todas"){ cur = "Todas"; renderNews(); }
+    const el = document.getElementById(id); if(!el) return;
+    el.classList.add("in","alvo"); setTimeout(() => el.scrollIntoView({behavior:"smooth", block:"start"}), 150);
+    setTimeout(() => el.classList.remove("alvo"), 4000);
+  };
+  addEventListener("hashchange", irPara); irPara();
 
   // whatsapp links
   document.querySelectorAll(".wa-link").forEach(a => { a.href = waURL(a.dataset.msg); a.target = "_blank"; a.rel = "noopener"; });
