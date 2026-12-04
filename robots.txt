@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oconsultorcerto.com.br/sitemap.xml
