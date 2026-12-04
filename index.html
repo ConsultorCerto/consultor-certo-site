@@ -319,6 +319,15 @@
   .sh-toast.on{opacity:1;transform:translateX(-50%)}
   .news article.alvo{outline:3px solid var(--coral);outline-offset:3px}
   section[id]{scroll-margin-top:80px}.news article{scroll-margin-top:90px}
+
+  .avalie{background:linear-gradient(135deg,#0c1838,#1b2f6b);color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+  .avalie .stars{font-size:2.2rem;color:#ffc531;letter-spacing:6px;line-height:1}
+  .avalie h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);margin:.4em 0 .3em}
+  .avalie p{color:#cfd8ef;margin:0}
+  .avalie ol{margin:14px 0 0;padding-left:20px;color:#cfd8ef}
+  .avalie .acts{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .btn-google{background:#fff;color:#0c1838}.btn-google:hover{background:#e8edf9}
+  @media(max-width:760px){.avalie{grid-template-columns:1fr;padding:28px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "InsuranceAgency", "name": "Consultor Certo", "alternateName": "O Consultor Certo – New Master Planos de Saúde e Odonto", "url": "https://oconsultorcerto.com.br/", "logo": "https://oconsultorcerto.com.br/img/logo.png", "image": "https://oconsultorcerto.com.br/img/logo.png", "description": "Corretor de plano de saúde e odontológico no Rio de Janeiro. Cotação grátis pelo WhatsApp com Amil, Bradesco Saúde, SulAmérica, Porto Saúde, MedSênior e mais. Planos individuais, familiares, MEI e empresariais.", "telephone": "+55 21 96606-8588", "priceRange": "Cotação grátis", "areaServed": {"@type": "State", "name": "Rio de Janeiro"}, "address": {"@type": "PostalAddress", "streetAddress": "Avenida Rio Branco, 108", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR"}, "department": [{"@type": "InsuranceAgency", "name": "Consultor Certo – Niterói", "telephone": "+55 21 96606-8588", "address": {"@type": "PostalAddress", "streetAddress": "Rua José Clemente, 42", "addressLocality": "Niterói", "addressRegion": "RJ", "addressCountry": "BR"}}, {"@type": "InsuranceAgency", "name": "Consultor Certo – Estande São Gonçalo", "telephone": "+55 21 96606-8588", "address": {"@type": "PostalAddress", "streetAddress": "Rua Yolanda Saad Abuzaid, 51 – Alcântara", "addressLocality": "São Gonçalo", "addressRegion": "RJ", "addressCountry": "BR"}}], "sameAs": ["https://www.facebook.com/oconsultorcerto", "https://www.instagram.com/oconsultorcerto"], "knowsAbout": ["Plano de saúde", "Plano odontológico", "Plano de saúde empresarial", "Plano de saúde MEI", "Portabilidade de carência"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qual o melhor plano de saúde no Rio de Janeiro?", "acceptedAnswer": {"@type": "Answer", "text": "Depende da sua idade, do seu bairro, dos hospitais que você quer na rede e do seu orçamento. No Rio de Janeiro, Amil, Bradesco Saúde, SulAmérica, Porto Saúde, MedSênior, Assim e Leve Saúde têm redes e preços bem diferentes. O consultor compara todas e indica a que tem o melhor custo-benefício para você, sem custo."}}, {"@type": "Question", "name": "Quanto custa uma cotação?", "acceptedAnswer": {"@type": "Answer", "text": "Nada. A cotação e a orientação do corretor são gratuitas para você; a corretora é remunerada pela operadora."}}, {"@type": "Question", "name": "Por que não há tabela de preços no site?", "acceptedAnswer": {"@type": "Answer", "text": "O preço depende de idade, cidade, rede credenciada, acomodação e coparticipação. Para não mostrar valores desatualizados, o corretor monta a cotação certa para o seu caso pelo WhatsApp."}}, {"@type": "Question", "name": "Com CNPJ ou MEI o plano fica mais barato?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria dos casos sim, porque planos PME costumam ter mensalidade inicial menor que os individuais. Em compensação, o reajuste anual não tem teto da ANS."}}, {"@type": "Question", "name": "Posso trocar de plano sem cumprir carência de novo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, pela portabilidade de carências, desde que você cumpra o tempo mínimo no plano atual, esteja em dia e o novo plano seja compatível."}}, {"@type": "Question", "name": "Meu reajuste veio acima do permitido. O que faço?", "acceptedAnswer": {"@type": "Answer", "text": "Nos planos individuais, o teto do ciclo maio/2026–abril/2027 é 5,11%. Se veio acima, peça explicação à operadora e registre reclamação na ANS (0800 701 9656)."}}]}</script>
@@ -339,6 +348,7 @@
     susep: "",                          // registro SUSEP da corretora
     facebook: "https://www.facebook.com/oconsultorcerto",
     instagram: "https://www.instagram.com/oconsultorcerto",
+    avaliacao: "https://www.google.com/search?q=O+Consultor+Certo+planos+de+sa%C3%BAde+e+odonto",   // troque pelo link g.page/r/... do Perfil da Empresa
     atualizadoEm: "30/11/2026",
     proximaAtualizacao: "07/12/2026"
   };
@@ -483,6 +493,24 @@
           <li><b>Busque o melhor custo-benefício</b> para as suas condições.</li>
         </ol>
         <a class="btn btn-wa wa-link" data-msg="Olá, Wellington! Vi seu vídeo no site e quero ajuda para escolher um plano de saúde." href="#">Vem conversar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIE NO GOOGLE -->
+  <section class="block" id="avalie">
+    <div class="wrap">
+      <div class="avalie">
+        <div>
+          <div class="stars">★★★★★</div>
+          <h2>Já é cliente? Sua opinião vale muito!</h2>
+          <p>Cada avaliação no Google ajuda outras famílias a encontrarem um atendimento de confiança na hora de escolher o seu Plano de Saúde.</p>
+          <ol><li>Toque no botão ao lado (ou busque “O Consultor Certo” no Google)</li><li>Clique em “Escrever avaliação” e dê suas estrelas</li></ol>
+        </div>
+        <div class="acts">
+          <a class="btn btn-google" id="btnAvaliar" href="#" target="_blank" rel="noopener">⭐ Avaliar no Google</a>
+          <a class="btn btn-wa wa-link" data-msg="Olá, Wellington! Quero tirar uma dúvida sobre o meu Plano de Saúde." href="#">Falar com o consultor</a>
+        </div>
       </div>
     </div>
   </section>
@@ -849,6 +877,9 @@ const FAQ = [
       <a class="wa wa-link" data-msg="Olá! Quero agendar um atendimento presencial na unidade ${esc(e.tipo)} (${esc(e.nome)})." href="#">Agendar visita</a></div></div>`).join("");
   $("#footAddr").innerHTML = ENDERECOS.map(e => `<p class="addr"><b>${esc(e.tipo)}:</b> ${esc(e.end)}, ${esc(e.bairro)}</p>`).join("");
   document.querySelectorAll(".loc").forEach(el => el.classList.add("reveal"));
+
+  // botão de avaliação no Google
+  var _av=document.getElementById("btnAvaliar"); if(_av && CONFIG.avaliacao) _av.href=CONFIG.avaliacao;
 
   // redes sociais
   const ICON = {
