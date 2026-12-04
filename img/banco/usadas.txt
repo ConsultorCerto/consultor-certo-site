@@ -1,2 +1,3 @@
 2026-11-30 img/banco/familia-04.jpg reajuste-empresarial-2027
-2026-12-04 img/banco/idosos-02.jpg avaliacao-google
+2026-12-04 img/banco/idosos-02.jpg avaliacao-google (substituída: já usada antes)
+2026-12-04 img/banco/familia-07.jpg avaliacao-google-v2
