@@ -55,6 +55,11 @@
   nav.links a{color:var(--ink-2);text-decoration:none;font-weight:500}
   nav.links a:hover{color:var(--teal)}
   @media(max-width:860px){nav.links{display:none}}
+  .opbar{background:#fff;border-bottom:1px solid var(--line);font-size:.9rem}
+  .opbar .wrap{display:flex;gap:.4em;align-items:center;overflow-x:auto;white-space:nowrap;padding-top:.45em;padding-bottom:.45em}
+  .opbar span{color:var(--muted);font-weight:600;margin-right:.3em}
+  .opbar a{color:var(--teal-d);text-decoration:none;font-weight:600;padding:.35em .8em;border:1px solid var(--line);border-radius:999px;background:var(--mint)}
+  .opbar a:hover{background:var(--teal);color:#fff}
 
   /* hero */
   .hero{padding:64px 0 48px}
@@ -358,7 +363,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <a href="#topo" class="logo"><img src="img/logo-icone.png" alt=""><span class="brand">Consultor <b>Certo</b></span></a>
+    <a href="#topo" class="logo"><img src="img/logo-emblema.png" alt=""><span class="brand">Consultor <b>Certo</b></span></a>
     <nav class="links">
       <a href="#campanhas">Campanhas</a>
       <a href="#noticias">Notícias</a>
@@ -375,6 +380,7 @@
     </a>
   </div>
 </header>
+<nav class="opbar" aria-label="Planos por operadora"><div class="wrap"><span>Planos por operadora:</span><a href="sulamerica/">SulAmérica</a><a href="leve-saude/">Leve Saúde</a><a href="hapvida/">Hapvida</a><a href="medsenior/">MedSênior</a><a href="amil/">Amil</a></div></nav>
 
 <main id="topo">
   <!-- CAPA -->
@@ -629,7 +635,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <a href="#topo" class="logo" style="margin-bottom:10px"><img src="img/logo-icone.png" alt=""><span class="brand">Consultor <b>Certo</b></span></a>
+        <a href="#topo" class="logo" style="margin-bottom:10px"><img src="img/logo-emblema.png" alt=""><span class="brand">Consultor <b>Certo</b></span></a>
         <p>Portal de informação sobre saúde suplementar mantido por consultor independente. Receba o resumo semanal do mercado:</p>
         <form class="nl" id="nlForm"><input type="email" id="nlEmail" placeholder="Seu e-mail" required><button class="btn btn-wa" type="submit">Assinar</button></form>
         <div id="nlMsg"></div>
