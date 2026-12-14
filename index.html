@@ -354,8 +354,8 @@
     facebook: "https://www.facebook.com/oconsultorcerto",
     instagram: "https://www.instagram.com/oconsultorcerto",
     avaliacao: "https://g.page/r/CSN-hRfg2sq9EBM/review",   // link de avaliação do Perfil da Empresa no Google
-    atualizadoEm: "07/12/2026",
-    proximaAtualizacao: "14/12/2026"
+    atualizadoEm: "14/12/2026",
+    proximaAtualizacao: "21/12/2026"
   };
 </script>
 
@@ -669,15 +669,36 @@
      ========================================================= -->
 <script>
 const STATS = [
-  {n:"53,1 mi", l:"beneficiários de planos médico-hospitalares", s:"ANS, dados de set/2026"},
+  {n:"53,2 mi", l:"beneficiários de planos médico-hospitalares", s:"ANS, dados de out/2026"},
   {n:"5,11%", l:"teto de reajuste dos planos individuais (mai/26–abr/27)", s:"Menor desde 2000, exceto 2021"},
   {n:"9,9%", l:"reajuste médio dos planos coletivos no início de 2026", s:"Sem teto da ANS; negociado"},
-  {n:"R$ 12,1 bi", l:"lucro líquido das operadoras no 1º semestre de 2026", s:"ANS, set/2026"}
+  {n:"R$ 15,6 bi", l:"lucro líquido das operadoras de janeiro a setembro de 2026", s:"ANS, nov/2026; queda de 12,7% em um ano"}
 ];
 
 const NEWS = [
   {
-    tag:"Justiça", date:"2026-12-02", feat:true,
+    tag:"Rio de Janeiro", date:"2026-12-04", feat:true,
+    title:"Justiça do Rio proíbe Assim Saúde de cancelar planos PME sem justificativa",
+    text:"Em decisão provisória de 2 de dezembro, o Tribunal de Justiça do Rio atendeu a pedido do Procon-RJ e da Secretaria estadual de Defesa do Consumidor e proibiu a Assim Saúde de rescindir, sem motivo, contratos empresariais com menos de 30 vidas. A operadora também deve suspender cancelamentos já avisados a pessoas com deficiência, autismo ou em tratamento contínuo e, em até cinco dias úteis, retomar tratamentos interrompidos desde janeiro, sem exigir nova carência. A empresa ainda pode se defender no processo.",
+    why:"Quem tem plano PME com poucas vidas e recebeu aviso de cancelamento sem explicação deve guardar a carta, pedir o motivo por escrito e procurar o Procon ou a ANS antes de ficar sem cobertura.",
+    src:"Diário do Rio", url:"https://diariodorio.com/saude/2026/12/04/justica-proibe-assim-saude-de-cancelar-planos-sem-justificativa-e-exige-retomada-de-tratamentos.html"
+  },
+  {
+    tag:"Mercado", date:"2026-12-14",
+    title:"Planos médicos chegam a 53,2 milhões de clientes; odonto cresce mais de 9% no Rio",
+    text:"Os dados de outubro da ANS mostram 53,2 milhões de beneficiários em planos médico-hospitalares, alta de cerca de 1,2% em 12 meses, puxada pelos planos empresariais. Os individuais e familiares encolheram 3,2% no mesmo período. Os planos exclusivamente odontológicos somam 37,6 milhões de vínculos e, no estado do Rio, cresceram 9,37% em um ano.",
+    why:"Com o plano individual cada vez mais raro, o CNPJ ou MEI virou a porta de entrada mais comum; e o plano odontológico é uma forma simples de completar a proteção da família.",
+    src:"Revista Apólice / ANS", url:"https://revistaapolice.com.br/2026/12/planos-de-saude-chegam-a-532-milhoes-de-beneficiarios/"
+  },
+  {
+    tag:"Operadoras", date:"2026-12-08",
+    title:"Lucro das operadoras cai 12,7% até setembro; Amil e SulAmérica ganham menos",
+    text:"Segundo o painel da ANS, o setor lucrou R$ 15,6 bilhões de janeiro a setembro de 2026, contra R$ 17,9 bilhões no mesmo período de 2025, e a margem líquida caiu de 7,1% para 5,7%. A Bradesco Saúde lucrou R$ 2,87 bilhões, enquanto a Amil recuou para R$ 1,68 bilhão e a SulAmérica para R$ 1,26 bilhão. Cerca de 76% das operadoras fecharam o período no azul.",
+    why:"Margens menores aumentam a pressão por reajustes altos nos planos coletivos em 2027; comparar operadoras antes da renovação ajuda a negociar.",
+    src:"Revista Apólice / ANS", url:"https://revistaapolice.com.br/2026/12/lucro-das-operadoras-de-saude-cai-127-ate-setembro/"
+  },
+  {
+    tag:"Justiça", date:"2026-12-02",
     title:"STJ confirma: plano “empresarial” só com a família pode ter reajuste de plano individual",
     text:"O Superior Tribunal de Justiça vem mantendo decisões que tratam como “falso coletivo” o contrato feito por CNPJ ou MEI que, na prática, reúne só pessoas da mesma família. Em outubro, a 3ª Turma rejeitou recursos de operadoras em casos com quatro beneficiários parentes e manteve os índices de reajuste da ANS para planos individuais. A revisão e a eventual devolução de valores não são automáticas e dependem de análise de cada contrato.",
     why:"Quem tem plano PME só com familiares e recebeu reajustes altos deve guardar contrato, boletos e cartas de reajuste e avaliar se cabe a revisão.",
@@ -738,27 +759,6 @@ const NEWS = [
     text:"A ANS incluiu na lista de cobertura obrigatória o painel de sequenciamento genético (NGS), que analisa vários genes de uma só vez, e o medicamento tepotinibe. Os dois tratam câncer de pulmão e passam a ser exigidos dos planos a partir de 1º de fevereiro de 2027.",
     why:"A partir de fevereiro/2027, pacientes com indicação médica podem exigir o exame e o remédio do plano regulamentado, sem precisar de ação judicial.",
     src:"ANS (gov.br)", url:"https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/tratamento-para-cancer-de-pulmao-ganha-reforcos-no-rol"
-  },
-  {
-    tag:"Operadoras", date:"2026-11-12",
-    title:"Hapvida perde 235 mil clientes no trimestre ao rever contratos coletivos",
-    text:"No 3º trimestre, a operadora encerrou ou renegociou contratos coletivos considerados deficitários ou inadimplentes, o que explica quase toda a queda da carteira, hoje com 8,4 milhões de pessoas. Outros cerca de 700 mil beneficiários seguem em contratos em análise, e o lucro ajustado caiu 68% em um ano.",
-    why:"Quem tem plano coletivo da Hapvida/NotreDame pode receber proposta de reajuste ou mudança de contrato; vale conhecer a portabilidade antes de aceitar.",
-    src:"Economic News Brasil", url:"https://economicnewsbrasil.com.br/2026/11/12/hapvida-perde-clientes-contratos-revisao/"
-  },
-  {
-    tag:"Operadoras", date:"2026-11-12",
-    title:"SulAmérica chega a 6,2 milhões de beneficiários e reduz sinistralidade",
-    text:"Controlada pela Rede D'Or, a SulAmérica cresceu cerca de 9% em número de clientes em um ano e fechou o 3º trimestre com sinistralidade de 77,7%, 2,4 pontos abaixo do mesmo período de 2025.",
-    why:"Sinistralidade em queda tende a dar mais margem para negociar reajustes menores na renovação de planos empresariais e PME.",
-    src:"Diário do Grande ABC", url:"https://www.dgabc.com.br/Noticia/4368499/rede-d-or-encerrou-o-terceiro-trimestre-de-2026-com-lucro-liquido-de-r-1-45-bilhao"
-  },
-  {
-    tag:"Mercado", date:"2026-11-11",
-    title:"Planos médico-hospitalares seguem lucrando desde o fim de 2023",
-    text:"Levantamento do Idec com dados da ANS mostra lucro operacional em todos os trimestres desde o 4º trimestre de 2023. O resultado reforça o debate sobre reajustes de planos coletivos, que não têm teto definido pela agência.",
-    why:"Na prática: ao negociar o reajuste do seu plano empresarial ou PME, peça a memória de cálculo e compare propostas de outras operadoras.",
-    src:"Idec", url:"https://idec.org.br/node/31606"
   }
 ];
 

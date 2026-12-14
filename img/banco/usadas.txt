@@ -2,3 +2,4 @@
 2026-12-04 img/banco/idosos-02.jpg avaliacao-google (substituída: já usada antes)
 2026-12-04 img/banco/familia-07.jpg avaliacao-google-v2
 2026-12-07 img/banco/natal-01.jpg natal-falso-coletivo
+2026-12-14 img/banco/natal-03.jpg natal-cancelamento-pme
