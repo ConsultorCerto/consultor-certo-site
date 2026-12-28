@@ -264,6 +264,19 @@
   .sobre .nm img{height:52px;max-width:100%}
   @media(max-width:860px){.sobre{grid-template-columns:1fr}.sobre .pic img.p{max-height:420px}}
 
+  /* ===== no dia a dia ===== */
+  .dia{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .dia article{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .dia .fotos{display:grid;gap:4px;grid-template-columns:2fr 1fr}
+  .dia .fotos.duas{grid-template-columns:1fr 1fr}
+  .dia .fotos img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
+  .dia .fotos img:first-child{grid-row:span 2}
+  .dia .fotos.duas img{grid-row:auto;aspect-ratio:3/5}
+  .dia .tx{padding:22px}
+  .dia h3{font-size:1.3rem;margin-bottom:.4em}
+  .dia p{margin:0;font-size:.97rem;color:var(--ink-2)}
+  @media(max-width:860px){.dia{grid-template-columns:1fr}}
+
   /* ===== campanhas ===== */
   .promos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .promo{position:relative;border-radius:22px;padding:28px;background:var(--paper);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;gap:10px}
@@ -481,6 +494,30 @@
         </ul>
         <div class="nm"><img src="img/newmaster.png" alt="New Master Planos de Saúde e Odonto" loading="lazy" decoding="async"><span>Parceria com a New Master<br>Planos de Saúde e Odonto</span></div>
         <div class="social" data-social data-label="Siga a gente:"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NO DIA A DIA -->
+  <section class="block" id="dia-a-dia">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Consultor Certo</div><h2>No dia a dia</h2></div></div>
+      <div class="dia">
+        <article>
+          <div class="fotos">
+            <img src="img/posts/2026-12-28-premio.jpg" width="800" height="1000" alt="Wellington Figueiredo com o prêmio de 3º lugar da New Master Filial Niterói" loading="lazy" decoding="async">
+            <img src="img/posts/2026-12-28-grupo.jpg" width="640" height="800" alt="Grupo na festa de fim de ano da New Master Filial Niterói" loading="lazy" decoding="async">
+            <img src="img/posts/2026-12-28-festa.jpg" width="480" height="600" alt="Wellington Figueiredo sorrindo no jardim da festa" loading="lazy" decoding="async">
+          </div>
+          <div class="tx"><h3>3º lugar na New Master Filial Niterói</h3><p>Wellington Figueiredo recebeu o prêmio de 3º lugar na festa de fim de ano da filial. Obrigado a cada cliente pela confiança. Em 2027, a meta é o 1º lugar!</p></div>
+        </article>
+        <article>
+          <div class="fotos duas">
+            <img src="img/posts/2026-12-28-praia-das-pedrinhas.jpg" width="600" height="1000" alt="Wellington Figueiredo na Praia das Pedrinhas, em São Gonçalo" loading="lazy" decoding="async">
+            <img src="img/posts/2026-12-28-campo-de-sao-bento.jpg" width="600" height="1000" alt="Wellington Figueiredo no Campo de São Bento, em Icaraí" loading="lazy" decoding="async">
+          </div>
+          <div class="tx"><h3>Um dia de trabalho na rua</h3><p>No mesmo dia, entreguei meus cartões na Praia das Pedrinhas, em São Gonçalo, e no Campo de São Bento, em Icaraí. Gosto de conversar olho no olho e entender o que cada família precisa.</p></div>
+        </article>
       </div>
     </div>
   </section>
